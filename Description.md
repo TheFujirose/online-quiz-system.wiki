@@ -9,7 +9,7 @@ The online-quiz-system is a web application running on a single Express server. 
 There are two User classes:
 
 1. **Regular User**: Take quizzes and view it's analytics.
-2. **Admin User**: Creates/edit quizzes, upload images for questions.
+2. **Admin User**: Creates/edit quizzes.
 
 ## 2.3 Features Summary
 
