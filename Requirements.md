@@ -46,6 +46,7 @@
     - Create/update quizzes
     - Create/update questions
     - View quiz versions
+    - Delete quizes
 3. Quiz versions must be created automatically when changes occur using semantic versioning
 
 ## 3.2 Non-functional Requirements
