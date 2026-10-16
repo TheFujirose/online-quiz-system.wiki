@@ -18,6 +18,7 @@
 2. Required questions must be answered before submission.
 3. Leaving a quiz before completion resets its progress.
 4. Users may retake a quiz unlimited times
+5. a Quiz cannot be taken if they are archived
 
 ### 3.1.3 Analytics
 
@@ -46,7 +47,8 @@
     - Create/update quizzes
     - Create/update questions
     - View quiz versions
-    - Delete quizes
+    - Delete a quiz
+    - Archive a quiz
 3. Quiz versions must be created automatically when changes occur using semantic versioning
 
 ## 3.2 Non-functional Requirements
