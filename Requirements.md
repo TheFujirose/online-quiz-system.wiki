@@ -28,7 +28,7 @@
     - Time since last attempt
     - Total time spent on quiz
     - progression of quiz success over time
-3. Analytics are only visible to user
+3. Analytics are only visible to user and admins
 4. Analytics are specific to the version of a quiz
 
 ### 3.1.4 Priority Queue Algorithm
